@@ -1,0 +1,53 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+header{
+    background-color: #FFF8F3;
+    padding-top: 50px;
+}
+nav{
+    width: 71%;
+    max-width: 1156px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+}
+nav .logo{
+    font-size: 45px;
+    font-weight: 700;
+    color: black;
+}
+.orange-colar{
+    color: #FD6E0A;
+}
+.list-item{
+    display: flex;
+    gap: 50px;
+    color: black;
+    align-items: center;
+    list-style-type: none;
+    
+}
+.list-item li a{
+    text-decoration: none;
+    color: #474747;
+    font-size: 20px;
+}
+.btn{
+    background-color: #FD6E0A;
+    color: white;
+    font-size: 20px;
+    padding: 18px 30px;
+    border: none;
+    border-radius: 5px;
+}
+
