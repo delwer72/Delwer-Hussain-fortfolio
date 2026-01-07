@@ -50,4 +50,53 @@ nav .logo{
     border: none;
     border-radius: 5px;
 }
+/* hero-section-start */
+
+
+/* about-section-start */
+#about{
+    padding: 130px;
+}
+.about-container{
+background-color:#FFF8F3;
+   width:71%;
+    max-width: 1156px;
+    margin: 0 auto;
+    
+}
+.about-heading h2{
+    margin: 0 auto;
+    text-align: center;
+    font-size: 35;
+    color: #181818;
+
+}
+
+.about-heading p{
+    text-align: center;
+    margin: 0 auto;
+    font-size: 18;
+    color: #757575;
+    padding: 30px;
+}
+.about-info{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.about-info p{
+    color: #757575;
+    font-size: 20;
+    text-align: center;
+}
+.about-info h3{
+    color: #474747;
+    font-size: 20;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
 
